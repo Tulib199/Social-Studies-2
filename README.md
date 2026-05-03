@@ -16,4 +16,4 @@ npx --yes serve .
 2. Repository **Settings** → **Pages** → **Build and deployment** → Source: **Deploy from a branch**.
 3. Branch: **main**, folder: **/ (root)** → Save.
 
-The game will be available at `https://<your-username>.github.io/<repo-name>/`.
+The game will be available at `https://tulib199.github.io/Social-Studies-2/` (after Pages is enabled for this repo).
