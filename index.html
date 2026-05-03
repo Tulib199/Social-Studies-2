@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Score the Goal — Number Board</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Score the Goal</h1>
+    <p class="subtitle">Pick a number to reveal a question. Each number is used once.</p>
+
+    <div class="main-panel">
+      <div class="hud">
+        <div class="hud-item">Score: <strong id="scoreVal">0</strong></div>
+        <div class="hud-item">Remaining: <strong id="remainingVal">0</strong></div>
+      </div>
+      <div class="number-board" id="numberBoard" aria-label="Question numbers"></div>
+      <div class="done-banner" id="doneBanner" hidden>All questions completed — great job!</div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="questionModal" role="dialog" aria-modal="true" aria-labelledby="questionCounter">
+    <div class="modal">
+      <h3 id="questionCounter"></h3>
+      <div class="question-text" id="questionText"></div>
+      <div class="answers" id="answersWrap"></div>
+      <div id="resultText"></div>
+      <button type="button" id="backBtn" style="display:none;">Back to board</button>
+    </div>
+  </div>
+
+  <script src="./questions-data.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
